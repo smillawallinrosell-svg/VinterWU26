@@ -1,1 +1,51 @@
-/* Här skrivs all din CSS */
+.wrapper {
+    display: grid;
+    grid-template-columns: 20% 30% 30% 20%;
+    grid-template-rows: 15vh 60vh 30vh 45vh 15vh;
+    row-gap: 10px;
+    grid-template-areas: 
+    "header header header header"
+    ". hvdbild hvdbild ."
+    "sec sec sec sec"
+    ". karta article ."
+    "footer footer footer footer";
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(62, 160, 112, 1);
+}
+
+.hvdbild {
+    grid-area: hvdbild;
+    background-color: rgb(62, 160, 112, 1);
+}
+
+.sec {
+    grid-area: sec;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.exempel {
+    background-color: rgb(62, 160, 112, 1);
+    padding: 70px 80px 70px 60px;
+}
+
+aside {
+    grid-area: karta;
+    background-color: rgb(62, 160, 112, 1);
+    padding: 30px;
+}
+
+article {
+    grid-area: article;
+    background-color: rgb(62, 160, 112, 1);
+}
+
+footer {
+    grid-area: footer;
+    background-color: rgb(62, 160, 112, 1);
+}
