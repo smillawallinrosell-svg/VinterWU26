@@ -1,0 +1,220 @@
+@font-face {
+    font-family: dessert;
+    src: url(../misc/super-dessert-font/SuperDessert-EaAyj.ttf);
+}
+
+body {
+    /* background-image: url("../img/Clouds.jpg"); */
+    background-color: rgb(221, 213, 208);
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 30% 20% 20% 30%;
+    grid-template-rows: 8vh 60vh 20vh 15vh 75vh 15vh;
+    row-gap: 10px;
+    grid-template-areas: 
+    "header header nav nav"
+    "hvdbild hvdbild hvdbild hvdbild"
+    "rutor rutor rutor rutor"
+    "banor banor banor banor"
+    "sec sec sec sec"
+    "footer footer footer footer";
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(221, 213, 208);
+
+    display: flex;
+    align-items: center;
+}
+
+h1 {
+    font-family: dessert;
+    font-size: 23px;
+    margin: 30px;
+    margin-left: 55px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgb(221, 213, 208);
+    font-size: 15px;
+
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin: 20px;
+}
+
+a {
+    font-family: dessert;
+    color: black;
+    padding: 15px 25px 15px 25px;
+    border-radius: 15px;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: rgb(62, 160, 112, 1);
+}
+
+.hvdbild {
+    grid-area: hvdbild;
+    background-image: url("../img/castle.png");
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pris {
+    background-color: rgb(62, 160, 112, 1);
+}
+
+#boka {
+    padding: 20px 40px 20px 40px;
+    border-radius: 20px;
+}
+
+.pris:hover {
+    background-color: #32805A;
+}
+
+aside {
+    grid-area: rutor;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+.rutor {
+    background-color: rgb(62, 160, 112, 1);
+    width: 33%;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#ruta1 {
+    margin-right: 10px;
+}
+
+#icon1 {
+    height: 70%;
+}
+
+#ruta2 {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#icon2 {
+    height: 60%;
+}
+
+#ruta3 {
+    margin-left: 10px;
+}
+
+#icon3 {
+    height: 70%;
+}
+
+.arrow {
+    width: 15%;
+    height: 20%;
+    background-color: rgb(221, 213, 208);
+    padding: 10px;
+    border-radius: 30%;
+
+    display: flex;
+    align-items: end;
+}
+
+.rutor:hover {
+    background-color: #32805A;
+}
+
+.sec {
+    grid-area: sec;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+/* Hur får jag korten att passa mellan hvdbild och karta? */
+
+h2 {
+    font-size: 40px;
+    grid-area: banor;
+    display: flex;
+    justify-content: center;
+} 
+
+.card {
+    background: rgb(210, 236, 227);
+    width: 310px;
+    margin: 30px;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+}
+
+.card-image {
+    height: 150px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.car-1 {
+    background-image: url("../img/spooky_golf.png");
+}
+
+.car-2 {
+    background-image: url("../img/lego_golf.png");
+}
+
+.car-3 {
+    background-image: url("../img/ponk_golf.jpg");
+}
+
+.card p {
+    padding: 10px;
+}
+
+.card a {
+    background-color: #32805A;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
+}
+
+.card a:hover {
+    background: rgb(221, 213, 208);
+    color: black;
+}
+
+.card:hover {
+    background: #84B39C;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 0.5s ease;
+}
+
+footer {
+    grid-area: footer;
+    background-color: rgb(62, 160, 112, 1);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
