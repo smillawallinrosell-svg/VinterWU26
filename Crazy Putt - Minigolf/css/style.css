@@ -19,7 +19,7 @@ body {
 .wrapper {
     display: grid;
     grid-template-columns: 30% 20% 20% 30%;
-    grid-template-rows: 8vh 60vh 13vh 13vh 8vh 70vh 15vh;
+    grid-template-rows: 8vh 60vh 10vh 13vh 8vh 70vh 15vh;
     row-gap: 10px;
     grid-template-areas: 
     "header header nav nav"
@@ -83,9 +83,10 @@ a:hover {
 
 .hvdbild {
     grid-area: hvdbild;
-    background-image: url("../img/hvdbild.png");
-    background-position: center;
-    background-size: contain;
+    background-image: url("../img/mingolfäng.jpg");
+    background-position: center 25%;
+    background-size: cover;
+    border-radius: 10px;
 
     display: flex;
     align-items: center;
@@ -93,14 +94,17 @@ a:hover {
 }
 
 #boka {
-    background-color: rgb(62, 160, 112, 1);
-    padding: 25px 40px 25px 40px;
-    border-radius: 20px;
+    background-color: black;
+    color: #DDD5D0;
+    padding: 15px 30px 15px 30px;
+    border-radius: 10px;
 }
 
 #boka:hover {
+    background-color: rgb(62, 160, 112, 1);
+    color: black;
     cursor: pointer;
-    transform: scale(1.07);
+    transform: scale(1.1);
     transition: all 0.5s ease;
 }
 
@@ -115,7 +119,7 @@ aside {
     background-color: black;
     width: 33vw;
     box-sizing: border-box;
-    border-radius: 30px;
+    border-radius: 10px;
     padding-right: 1.5%;
     padding-left: 1.5%;
 
@@ -153,12 +157,12 @@ aside {
 .rut-text {
     margin: 5px 0 0 0;
     font-size: 80%;
-    width: 200%;
+    width: 300%;
 }
 
 #icon1 {
-    height: 30%;
-    width: 30%;
+    height: 20%;
+    width: 20%;
 }
 
 #ruta2 {
@@ -171,8 +175,8 @@ aside {
 }
 
 #icon2 {
-    height: 11%;
-    width: 11%;;
+    height: 8%;
+    width: 8%;;
 }
 
 #ruta3 {
@@ -191,8 +195,8 @@ aside {
 }
 
 #icon3 {
-    height: 16%;
-    width: 16%;
+    height: 12%;
+    width: 12%;
     margin-right: 13px;
 }
 
@@ -206,6 +210,15 @@ aside {
     cursor: pointer;
     transform: scale(1.2);
     transition: all 0.5s ease;
+}
+
+.hitta_hit {
+    padding: 0px;
+    background: none;
+}
+
+.hitta_hit:hover {
+    background: none;
 }
 
 .sec {
@@ -254,6 +267,7 @@ h2 {
 
 .car-2 {
     background-image: url("../img/lego_golf.png");
+    background-position: center 55%;
 }
 
 .car-3 {
@@ -266,7 +280,8 @@ h2 {
 }
 
 .card p {
-    padding: 10px;
+    padding: 10px 30px 10px 30px;
+    text-align: center;
 }
 
 .card a {
@@ -287,14 +302,15 @@ h2 {
 footer {
     grid-area: footer;
     background-color: rgb(62, 160, 112, 1);
-    color: #DDD5D0;
+    color: black;
 
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
 }
 
-/* Öppetider & BOKNING HTML ----------------------------------------- */
+/* Öppetider & Bokning HTML ----------------------------------------- */
 .container {
     display: grid;
     grid-template-columns: 20% 30% 30% 20%;
@@ -517,4 +533,77 @@ article {
 
 .fot {
     margin-top: 10vh;
+}
+
+/* Hitta hit! HTML --------------------------------------------------------- */
+.cointainer {
+    display: grid;
+    grid-template-columns: 20% 30% 30% 20%;
+    grid-template-rows: 8vh 65vh 16vh 53vh 13vh 10vh 21vh 15vh;
+    grid-template-areas: 
+    "header header nav nav"
+    "stor stor stor stor"
+    ". adress adress ."
+    ". karta förklaring ."
+    ". dit dit ."
+    ". extra extra ."
+    "rutor rutor rutor rutor"
+    "footer footer footer footer";
+}
+
+.stor_bild {
+    grid-area: stor;
+    background-image: url("../img/Edinburgh_of_the_Seven_Seas.jpg");
+    background-size: cover;
+    background-position: center 45%;
+    border-radius: 10px;
+    margin-bottom: 3vh;
+    margin-top: 2vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stor_text {
+    color: white;
+    font-size: 300%;
+    margin-bottom: 3vh;
+}
+
+.adress {
+    grid-area: adress;
+}
+
+.karta {
+    grid-area: karta;
+    background-image: url("../img/Karta.jpg");
+    background-size: contain;
+    border: solid white;
+    border-radius: 10px;
+    margin-bottom: 3vh;
+}
+
+.förklaring {
+    grid-area: förklaring;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 3vh;
+}
+
+.dit {
+    grid-area: dit;
+}
+
+.dit-text {
+    grid-area: extra;
+    display: grid;
+    justify-content: center;
+}
+
+.marginal {
+    margin-bottom: 8vh;
 }
