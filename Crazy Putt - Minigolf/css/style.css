@@ -19,7 +19,7 @@ body {
 .wrapper {
     display: grid;
     grid-template-columns: 30% 20% 20% 30%;
-    grid-template-rows: 8vh 60vh 15vh 13vh 8vh 70vh 15vh;
+    grid-template-rows: 8vh 60vh 13vh 13vh 8vh 70vh 15vh;
     row-gap: 10px;
     grid-template-areas: 
     "header header nav nav"
@@ -79,12 +79,11 @@ a {
 
 a:hover {
     background-color: rgb(62, 160, 112, 1);
-    color: white;
 }
 
 .hvdbild {
     grid-area: hvdbild;
-    background-image: url("../img/minigolf.png");
+    background-image: url("../img/hvdbild.png");
     background-position: center;
     background-size: contain;
 
@@ -95,7 +94,6 @@ a:hover {
 
 #boka {
     background-color: rgb(62, 160, 112, 1);
-    color: white;
     padding: 25px 40px 25px 40px;
     border-radius: 20px;
 }
@@ -114,9 +112,10 @@ aside {
 }
 
 .rutor {
-    background-color: rgb(62, 160, 112, 1);
-    width: 33%;
-    border-radius: 20px;
+    background-color: black;
+    width: 33vw;
+    box-sizing: border-box;
+    border-radius: 30px;
     padding-right: 1.5%;
     padding-left: 1.5%;
 
@@ -126,37 +125,81 @@ aside {
 }
 
 .rutor p {
-    color: white;
+    color: #DDD5D0;
 
 }
 
 #ruta1 {
     margin-right: 15px;
     margin-left: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.rut {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rut-rub {
+    margin: 0;
+    color: #DDD5D0;
+    width: 200%;
+}
+
+.rut-text {
+    margin: 5px 0 0 0;
+    font-size: 80%;
+    width: 200%;
+}
+
+#icon1 {
+    height: 30%;
+    width: 30%;
 }
 
 #ruta2 {
     margin-left: 15px;
     margin-right: 15px;
+
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+}
+
+#icon2 {
+    height: 11%;
+    width: 11%;;
 }
 
 #ruta3 {
     margin-left: 15px;
     margin-right: 40px;
+
+    display: flex;
+    justify-content: space-between;
 }
 
-.icon {
-    height: 50%;
-    margin-right: 10px;
+#rut3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
 }
 
 #icon3 {
-    height: 90%;
+    height: 16%;
+    width: 16%;
+    margin-right: 13px;
 }
 
 .arrow {
-    width: 20%;
-    height: 30%;
+    width: 15%;
+    height: 25%;
+    margin-left: 80%;
 }
 
 .arrow:hover {
@@ -244,6 +287,7 @@ h2 {
 footer {
     grid-area: footer;
     background-color: rgb(62, 160, 112, 1);
+    color: #DDD5D0;
 
     display: flex;
     align-items: center;
